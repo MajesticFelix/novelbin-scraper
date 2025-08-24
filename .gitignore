@@ -1,0 +1,5 @@
+venv/
+novelbin.md
+scraper_full.log
+__pycache__
+dataset
